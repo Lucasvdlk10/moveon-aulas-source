@@ -1,0 +1,66 @@
+/* Scoped refinements requested in the attached MoveOn conversation. */
+.app-brand span { display: none; }
+.sidebar .app-brand { justify-content: center; }
+.nav-item .nav-icon { display: inline-grid; place-items: center; flex: 0 0 22px; }
+.nav-item .nav-icon svg, .notification svg, .help-card svg, .profile-menu svg, .search svg, .admin-sidebar nav svg, .admin-sidebar-bottom svg { width: 18px; height: 18px; }
+.admin-sidebar nav button, .admin-sidebar-bottom button { display: flex; align-items: center; gap: 10px; }
+.admin-sidebar nav button svg, .admin-sidebar-bottom button svg { flex: 0 0 18px; }
+.sidebar-bottom .logout { display: inline-flex; align-items: center; justify-content: flex-start; gap: 9px; }
+
+.notification-wrap, .profile-wrap { position: relative; }
+.topbar .notification { position: relative; display: grid; place-items: center; }
+.topbar .notification i { display: none; }
+.notification-count { position: absolute; top: -4px; right: -5px; min-width: 18px; height: 18px; padding: 0 4px; border-radius: 999px; background: #d7a629; color: #172335; font-size: 10px; font-weight: 800; line-height: 18px; text-align: center; }
+.notification-popover { position: absolute; z-index: 60; top: calc(100% + 12px); right: 0; width: min(340px, calc(100vw - 28px)); padding: 18px; border: 1px solid #e5e9ee; border-radius: 14px; background: #fff; box-shadow: 0 18px 45px rgb(19 33 52 / 16%); color: #172335; }
+.notification-popover h2 { margin: 0 0 12px; font-size: 16px; }
+.notification-popover ul { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.notification-popover li { display: grid; gap: 3px; padding: 10px 0; border-bottom: 1px solid #edf0f3; }
+.notification-popover li b { font-size: 13px; }
+.notification-popover li span, .notification-popover > p { margin: 0; color: #697586; font-size: 12px; }
+.notification-agenda-link { margin-top: 12px; border: 0; background: transparent; color: #1e4764; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+
+.profile.profile { display: flex; align-items: center; gap: 10px; width: auto; padding: 5px 8px; border: 0; border-radius: 12px; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.profile.profile:hover, .profile.profile:focus-visible { background: #f2f5f7; }
+.profile-copy { display: grid; gap: 2px; min-width: 0; }
+.profile-copy b { max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.profile-copy small { max-width: 160px; overflow: hidden; color: #738091; font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }
+.profile-chevron { flex: 0 0 16px; width: 16px; height: 16px; }
+.profile .avatar img, .settings-avatar img { display: block; width: 100%; height: 100%; border-radius: inherit; object-fit: cover; }
+.profile-menu button { display: flex; align-items: center; gap: 10px; }
+.profile-menu button svg { flex: 0 0 18px; color: #526172; }
+.profile-menu button.danger svg { color: currentColor; }
+.profile-photo-row .settings-avatar { overflow: hidden; }
+.visually-hidden { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; overflow: hidden !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important; }
+
+.material-search > span { display: grid; place-items: center; }
+.material-download { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 0 14px; border: 1px solid #dbe2e8; border-radius: 9px; color: #1f405a; font-size: 13px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.material-download:hover, .material-download:focus-visible { border-color: #b48c32; background: #fbf7ec; }
+.materials-empty { display: grid; min-height: 150px; place-items: center; padding: 24px; border: 1px dashed #cbd4dc; border-radius: 14px; background: #fbfcfd; color: #697586; text-align: center; }
+
+.student-support-page .support-hero label span, .support-topic-icon { display: grid; place-items: center; }
+.student-support-page .support-hero label span svg { width: 18px; height: 18px; }
+.support-topic-icon { width: 42px; height: 42px; border-radius: 12px; background: #f0f3f5; color: #27435a; }
+.support-grid article > button { display: inline-flex; align-items: center; gap: 6px; }
+.support-contact-channel { display: grid; gap: 8px; }
+.support-contact-channel a, .support-contact-channel button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 0 14px; border-radius: 9px; font: inherit; font-weight: 700; text-decoration: none; }
+.support-contact-channel a { background: #e8f3ed; color: #235b3d; }
+.support-contact-channel button { border: 1px solid #d8dee5; background: #f8f9fa; color: #6d7682; }
+.support-contact-channel button:disabled { cursor: not-allowed; opacity: .8; }
+.support-contact-channel svg { width: 18px; height: 18px; }
+.support-contact-pending, .support-local-note { color: #697586; font-size: 12px; line-height: 1.55; }
+.support-feedback { margin: 12px 0 0; color: #294e3c; font-size: 13px; font-weight: 650; }
+.support-local-note { display: block; margin-top: 12px; }
+.support-form button:disabled { cursor: wait; opacity: .72; }
+
+@media (max-width: 980px) {
+  .profile-copy { display: none; }
+  .profile.profile { gap: 4px; padding: 3px; }
+  .profile-chevron { display: none; }
+  .topbar .notification { display: grid !important; }
+  .notification-popover { position: fixed; top: 72px; right: 12px; }
+  .material-download { white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .notification-popover, .profile-menu { scroll-behavior: auto; transition-duration: .01ms !important; }
+}
+.continue-empty { display: grid; width: 100%; height: 100%; min-height: 240px; place-items: center; padding: 24px; background: linear-gradient(135deg, #edf1f4, #d9e1e7); color: #536575; font-size: 14px; font-weight: 650; text-align: center; }

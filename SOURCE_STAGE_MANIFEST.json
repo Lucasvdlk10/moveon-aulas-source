@@ -1,0 +1,272 @@
+{
+  "source_root": "C:\\Users\\Lucas\\Desktop\\LEIA IA\\MARKETING CORE\\CLIENTES\\MOVE ON\\PLATAFORMA 2027\\PLATAFORMA_MOVEON_REACT_OFICIAL",
+  "stage_root": "C:\\Users\\Lucas\\AppData\\Local\\hermes\\cache\\scratch\\moveon-aulas-source-stage",
+  "file_count": 53,
+  "manifest": [
+    {
+      "path": ".env.example",
+      "size": 130,
+      "sha256": "20bc2d042aba78454880377349f774ff3302c7c93a2165a2f4c4385e24904eb3"
+    },
+    {
+      "path": ".gitignore",
+      "size": 56,
+      "sha256": "e81803ce3f707b391c59ad82e8e4592e55eab85c8fbcdbcb826c9cd9fd8bb712"
+    },
+    {
+      "path": "docs/baseline/dashboard-aprovado.html",
+      "size": 7782,
+      "sha256": "d28663eda73a4915a0df131618cb92c9926cbc5dc4630a150285a2ebc47dfc46"
+    },
+    {
+      "path": "docs/baseline/login-aprovado.html",
+      "size": 2718,
+      "sha256": "528b7a04b23da14e11693b4e059eed3703e89285f2b431927b5e3c5c5e5d1959"
+    },
+    {
+      "path": "docs/baseline/platform-aprovado.css",
+      "size": 16369,
+      "sha256": "88af0aee0ef3ab8a31d1ef5f87ffb8a5ac230c1d0dbd5870f8a0abe459095216"
+    },
+    {
+      "path": "docs/baseline/VISUAL_APROVADO.md",
+      "size": 765,
+      "sha256": "c4d8b40e2dd365b9229242cf160ca723761edff5eb589a953cbcbecaa1e74b4c"
+    },
+    {
+      "path": "docs/support-integration.md",
+      "size": 1225,
+      "sha256": "4c240bce57d8f5f04f036a8238f8605ffdc3654cb2e535ccc8621b80fb8abe3b"
+    },
+    {
+      "path": "index.html",
+      "size": 469,
+      "sha256": "fa94c2b8fdf2df8b64da99240dcea45cc103203c2ec298572a8bc5a8c3a2f521"
+    },
+    {
+      "path": "OFICIAL_ULTIMA_VERSAO.md",
+      "size": 683,
+      "sha256": "583372ca521653c351a851bdd8e0763744dab25cdf510f25a888c6c4f3739e83"
+    },
+    {
+      "path": "package-lock.json",
+      "size": 64955,
+      "sha256": "2dc9ddd06e5e13b7499c59f6157e4e15a4fe250e76b75f305ae18be00bd2bb7a"
+    },
+    {
+      "path": "package.json",
+      "size": 625,
+      "sha256": "6dee9d05fe32b8dc0eef0251ecad0c1f2b2949c9c077af519d3ebf06d5f9b30b"
+    },
+    {
+      "path": "public/assets/img/auxiliar-veterinario.webp",
+      "size": 28174,
+      "sha256": "ab1bfce70117a1f8d6d83ea2f824066b33477d0462509fc083d29d35c1669945"
+    },
+    {
+      "path": "public/assets/img/fotografia.webp",
+      "size": 37544,
+      "sha256": "376c82e676f3a0ee713ca8a029e642f13ec8363029fe51124181686fe2f0dbb2"
+    },
+    {
+      "path": "public/assets/img/logo.png",
+      "size": 22989,
+      "sha256": "7c2609a676a296f2897561a7b805d11b8236eff09853d6382c53e395971b3c85"
+    },
+    {
+      "path": "src/AdminClassManager.css",
+      "size": 1485,
+      "sha256": "808ec46f9b2bc9a30545026bb0b997a79a3220466aa460927a9f2c3d9e3c78ea"
+    },
+    {
+      "path": "src/AdminClassManager.jsx",
+      "size": 9214,
+      "sha256": "7a3e1a5b340a32905875c26dc3079fbdad753ac570bb00f41ffb0650afb18b30"
+    },
+    {
+      "path": "src/AdminClassManager.test.jsx",
+      "size": 5855,
+      "sha256": "afd385f7f2b29d90769689e0eacd4d4e945ece1088b626cf002d71fe2c544620"
+    },
+    {
+      "path": "src/AdminOverview.css",
+      "size": 13527,
+      "sha256": "8ed63fd5e7d4901fb8c48f598180ee80ab7775ea8a8918a802f6e922eac6e65f"
+    },
+    {
+      "path": "src/AdminOverview.jsx",
+      "size": 19780,
+      "sha256": "597beba2f2d40773ef49695646e01525b93ac27195ec2b4567029bace7a61325"
+    },
+    {
+      "path": "src/AdminOverview.test.jsx",
+      "size": 8802,
+      "sha256": "459222e2d931e3345bc5340c55f20e3e8b45930c5c8a283ba3bde3c90e685e06"
+    },
+    {
+      "path": "src/AdminStudentManager.css",
+      "size": 12225,
+      "sha256": "59eea6deb64fe05be8c2bf18f6d4736c41e7a3548732b1b606f96da2dc9ade26"
+    },
+    {
+      "path": "src/AdminStudentManager.jsx",
+      "size": 12560,
+      "sha256": "e9540383b67d62999708978c68d042c4f409fad4564483eb22ef1d6d9b18bff1"
+    },
+    {
+      "path": "src/AdminStudentManager.test.jsx",
+      "size": 4480,
+      "sha256": "8cb903d8d7295d9077678183100119111603bc99a22dfaef2a186638c8815ba2"
+    },
+    {
+      "path": "src/App.jsx",
+      "size": 92440,
+      "sha256": "ba0faac5ac30e6e19596d182e67854ea975f9ff34257329e347c52206e11e042"
+    },
+    {
+      "path": "src/App.test.jsx",
+      "size": 18517,
+      "sha256": "de7bf4bfb0c16f37ec9f515a2a45e273bdb11902bdb057b7e687ee85c228eb3c"
+    },
+    {
+      "path": "src/main.jsx",
+      "size": 230,
+      "sha256": "b161ba9541eef269ba3b3cd5efc4010d4e23d0aae80441e192227ff35db016bb"
+    },
+    {
+      "path": "src/moveonDemoData.js",
+      "size": 1778,
+      "sha256": "f8676b5484cfa991f8d1f35542cb8ad715634f220b3ec3617bb97fe92304c03b"
+    },
+    {
+      "path": "src/moveonDemoData.test.js",
+      "size": 1387,
+      "sha256": "2e0c573c0749b979550b094fbd352c96bea2705d12d3e0aa86e22633ba78c9e7"
+    },
+    {
+      "path": "src/MoveOnIcon.jsx",
+      "size": 4257,
+      "sha256": "92aa54619a04c8892cc520bd0ce6ed308b0e25ba0732e13a8f50e66f48330431"
+    },
+    {
+      "path": "src/MoveOnIcon.test.jsx",
+      "size": 1492,
+      "sha256": "5dbea0cb56be9402f200688d44222a07c6288c9a1b66baa888b6859e6f5326dd"
+    },
+    {
+      "path": "src/moveonStudentEvents.js",
+      "size": 2600,
+      "sha256": "0f04da9db70c08558ae5a1b3cd4d3aa317b1b1aaef2cab641e8b668668ab587e"
+    },
+    {
+      "path": "src/moveonStudentEvents.test.js",
+      "size": 2067,
+      "sha256": "05a7ca4734930fda6d89c7d2c9aba1884741701462b2b6e423e1495878bc0267"
+    },
+    {
+      "path": "src/moveonSupport.js",
+      "size": 1661,
+      "sha256": "6a39253fb0a2b76db195c2d2c3a4bb960b4a443366043d27c687b560cb311bc3"
+    },
+    {
+      "path": "src/moveonSupport.test.js",
+      "size": 2119,
+      "sha256": "24fd416b722458a55a4c6e61ecd291336181eca0c5c2d4d57cf71a832a915ec1"
+    },
+    {
+      "path": "src/moveonViews.js",
+      "size": 1510,
+      "sha256": "19202a15e9c4dffcd447e9e9a96de3e31261fb959d842622793ab4d8660e52ab"
+    },
+    {
+      "path": "src/moveonViews.test.js",
+      "size": 1442,
+      "sha256": "7f70d57adeac600202b39412ab0f698371cfa27b7d887aad2f1d10bcf30c65c6"
+    },
+    {
+      "path": "src/PlatformFinish.css",
+      "size": 13156,
+      "sha256": "f70fbc9967ae7b2624b609a05de437720d68963e66bfe5d001896d7b1503da6e"
+    },
+    {
+      "path": "src/Requirements.test.jsx",
+      "size": 16670,
+      "sha256": "bddfb14466698c58fccdde005d4cef67686c893ffe024193e095ea64cdb67a56"
+    },
+    {
+      "path": "src/RestrictedLessonPlayer.css",
+      "size": 804,
+      "sha256": "32369ebed839860fdb37650714620d010e87c1c8ea004b2f6a247c1327fe767c"
+    },
+    {
+      "path": "src/RestrictedLessonPlayer.jsx",
+      "size": 10420,
+      "sha256": "9d82791123057ecbf9e41288a23d87e3e8b5a2ec014877d64c470a5ebbe69a20"
+    },
+    {
+      "path": "src/RestrictedLessonPlayer.test.jsx",
+      "size": 4878,
+      "sha256": "e64648a2624df8a75063db52c9932f206249b840d15c9232bd1710b5b55555f1"
+    },
+    {
+      "path": "src/restrictedVideo.js",
+      "size": 2476,
+      "sha256": "cb6ed03b1fe1854164371250b6e9cb213909b607e66ea963574e2cad3fdb7e3d"
+    },
+    {
+      "path": "src/restrictedVideo.test.js",
+      "size": 1584,
+      "sha256": "cc96380b8fefbc98345ad31bbd55db657aa5de9b199e222ec383ff6bf46903b6"
+    },
+    {
+      "path": "src/StudentExperience.css",
+      "size": 5954,
+      "sha256": "19b9f93232d7debcf9d7fcff0a5bb249da6a828338af3a3425523667037a8ebe"
+    },
+    {
+      "path": "src/StudentLessonPlayer.css",
+      "size": 3625,
+      "sha256": "6cd7933a6f26c79ae62f017751f335b5f8fc0e579f24b02409fd2918ba8de0e1"
+    },
+    {
+      "path": "src/StudentLessonPlayer.jsx",
+      "size": 8237,
+      "sha256": "653446f67342182e03b8fd0a07dca763888423c04be5cc0377b736ce163233e2"
+    },
+    {
+      "path": "src/StudentLessonPlayer.test.jsx",
+      "size": 3718,
+      "sha256": "518b7b314f6fd665883b3c2864ba7eb0892b6620f846ae6ed2cbdef115e1d20b"
+    },
+    {
+      "path": "src/StudentSupportPage.jsx",
+      "size": 6873,
+      "sha256": "29aca1ddef0fbc43c97d350c3ca166ed76ffa7671790c45e6f301e2319937377"
+    },
+    {
+      "path": "src/styles.css",
+      "size": 45125,
+      "sha256": "f10de16361f8a91b4e54042489f8cbad0eb98e7679d02b42be2cc217d24d5c12"
+    },
+    {
+      "path": "src/test-setup.js",
+      "size": 42,
+      "sha256": "977afde26bba6a51325908cd7713cbfdc87d18f06b78b237c8f364c44864b7de"
+    },
+    {
+      "path": "src/videoEmbed.js",
+      "size": 1539,
+      "sha256": "77652c77de8ac0de73092f9f153611bce4705cc0a2ea8f84a5cbd1704b7077c2"
+    },
+    {
+      "path": "src/videoEmbed.test.js",
+      "size": 1062,
+      "sha256": "aae2343b8e573643e428295bc0c6638e347462b35f271b742f5a32c38ab114f1"
+    },
+    {
+      "path": "vite.config.js",
+      "size": 275,
+      "sha256": "11edda7b729123ca444fba5de1741392952d326679ad88c06ca1958dacdda1d6"
+    }
+  ]
+}

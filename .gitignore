@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+# local secrets and generated data
+.env*
+!.env.example
+node_modules/
+dist/
+coverage/
+*.sqlite
+*.db
+*.log
