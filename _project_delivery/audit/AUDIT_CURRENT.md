@@ -31,12 +31,13 @@
 
 ## Current release preflight (2026-12-14)
 
-- GitHub readback confirms `Lucasvdlk10/moveon-aulas-source` is private with default branch `main`; the local integration worktree remains uncommitted/unpushed. Lucas explicitly authorized placing these files in that repository and requested a live platform.
+- GitHub readback confirms `Lucasvdlk10/moveon-aulas-source` is private with default branch `main`. Commit `5dcb4a156516d6148d74ebf176983ebe93269053` is pushed and verified on `integration/supabase-hostinger-prep`; `main` is unchanged. Lucas authorized the source-repository update and requested a live platform; no production deployment occurred.
 - Local verification today: 24 test files/158 tests passed with one worker; Vite build passed for 90 modules; `dist/.htaccess` includes the `/admin` and `/aluno` SPA routes; `git diff --check` passed; production dependency audit found zero vulnerabilities. This does not prove live Supabase Auth/RLS or Hostinger deployment.
 - Current Supabase readback: zero Auth users and zero public profiles. SMTP/redirects, first-admin invite/bootstrap and live-account testing remain unconfigured/unverified.
 - Public HTTPS check at 18:58 BRT resolved the hostname and no longer returned 525; the root returned HTTP 403 and `/admin` and `/aluno` returned HTTP 404 with `Server: cloudflare`.
 - Packager Pro 2.0 latest status: partial, 68/100, `safe_to_deliver=false`, zero blocking findings. Static-analysis warnings remain and have not been waived.
 - The Supabase key-list connector unexpectedly exposed the legacy `service_role` credential in its tool result despite reveal disabled. The value was not placed in files or used; it must be treated as exposed and rotated/disabled through the secure dashboard after reviewing dependencies.
+- Lucas authorized rotation, but no key change occurred because the existing Chrome process has no accessible window and the separate foreground-restore approval timed out. The legacy credential remains unrotated; production stays blocked.
 
 ## Release decision
 

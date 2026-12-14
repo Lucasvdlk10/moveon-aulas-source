@@ -2,12 +2,13 @@
 
 ## 2026-12-14 — Release preflight and live endpoint check
 
-- Lucas authorized updating private source repo `Lucasvdlk10/moveon-aulas-source` and requested the platform live. Current changes are still local/uncommitted; no deployment was made.
+- Lucas authorized updating private source repo `Lucasvdlk10/moveon-aulas-source` and requested the platform live. Commit `5dcb4a156516d6148d74ebf176983ebe93269053` was pushed to `integration/supabase-hostinger-prep` and verified on remote; default `main` is unchanged and no deployment was made.
 - Re-ran local gates: Vitest 24 files/158 passed with one worker; Vite build passed; `dist/.htaccess` contains `/admin` and `/aluno` rewrite rules; `git diff --check` passed; `npm audit --omit=dev` reported zero vulnerabilities.
 - Read back the dedicated Supabase project: zero Auth users and zero profiles. SMTP/redirect configuration, first-admin invitation/bootstrap and live Auth/RLS acceptance remain pending.
 - Public HTTPS readback at 18:58 BRT no longer returned 525; it returned 403 for `/` and 404 for `/admin` and `/aluno` with `Server: cloudflare`. Live hPanel readback confirmed deployment connected to public `moveon-aulas-demo` / `main`, automatic deployment enabled, latest listed commit `54d9b874` at 17:48 BRT; no settings changed.
 - Packager Pro 2.0 returned partial (68/100), `safe_to_deliver=false`, zero blocking findings; its remaining static-analysis warnings have not been waived.
 - API-key listing unexpectedly returned the legacy `service_role` credential in tool output despite reveal disabled. The value was not stored, used, or committed. Treat it as exposed; rotate/disable it through Supabase's secure dashboard after checking dependencies.
+- Lucas approved the rotation, but no key change was made because the existing Chrome window was inaccessible in the background and foreground restoration was not authorized before the prompt timed out. Production remains blocked until a verified rotation.
 
 ## 2026-12-11 — Role routes and enforced first-access password setup
 
