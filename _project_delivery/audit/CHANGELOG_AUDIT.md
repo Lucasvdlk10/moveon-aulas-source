@@ -9,6 +9,7 @@
 - Packager Pro 2.0 returned partial (68/100), `safe_to_deliver=false`, zero blocking findings; its remaining static-analysis warnings have not been waived.
 - API-key listing unexpectedly returned the legacy `service_role` credential in tool output despite reveal disabled. The value was not stored, used, or committed. Treat it as exposed; rotate/disable it through Supabase's secure dashboard after checking dependencies.
 - Lucas approved the rotation, but no key change was made because the existing Chrome window was inaccessible in the background and foreground restoration was not authorized before the prompt timed out. Production remains blocked until a verified rotation.
+- Independent read-only review found no high-confidence blocker in the auth/profile flow or reviewed RLS/lesson-view migration, but did not certify the entire 39-path diff. It confirmed the lesson completion limit is app-reported rather than watch-duration verified; this limitation remains explicit.
 
 ## 2026-12-11 — Role routes and enforced first-access password setup
 

@@ -27,6 +27,7 @@
 - Packager Pro 2.0 status after the latest run is `partial`, score 68/100, `safe_to_deliver=false`, with zero blocking findings. Static-analysis warnings remain and have not been waived.
 - A Supabase API-key listing readback unexpectedly included the legacy `service_role` credential even with reveal disabled. Its value was not recorded in project files, used, or committed. Treat that legacy credential as exposed and rotate/disable it through the secure Supabase dashboard after checking dependencies; do not use it in this deployment.
 - Lucas authorized rotation, but no key change occurred: the existing Chrome process has no accessible window, and the separate foreground-restore approval timed out. The credential remains unrotated; keep production blocked until rotation is verified.
+- Independent read-only review found no high-confidence source blocker in the auth/profile flow or the RLS/lesson-view migration it inspected, but did not certify all 39 changed paths. It noted lesson completion is app-reported, not verified watch duration; this remains a product limitation, not proof of viewing.
 - Release remains blocked on key containment, real Auth setup/account, verified build environment, current Hostinger binding and post-deploy live checks. Do not present the platform as fully functional or admit real learners until those gates pass.
 
 ## Resume safely
