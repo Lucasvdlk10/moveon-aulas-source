@@ -1,6 +1,13 @@
 node_modules/
 dist/
 coverage/
+supabase/.temp/
+_project_delivery/PACKAGER_RESULT.json
+_project_delivery/checksums/
+_project_delivery/handoff/
+_project_delivery/package/
+_project_delivery/reports/
+_project_delivery/snapshots/
 .env
 .env.*
 !.env.example

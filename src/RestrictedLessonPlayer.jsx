@@ -80,7 +80,7 @@ function VimeoPlayer({ video, onComplete, onStart }) {
           if (!completedRef.current && duration > 0 && currentTime >= duration - 0.75) {
             completedRef.current = true
             setState(value => ({ ...value, isPlaying: false, seconds: duration, duration }))
-            onCompleteRef.current?.()
+            await onCompleteRef.current?.()
           }
         } catch { /* an unconfirmed end must not count */ }
       })
@@ -93,7 +93,7 @@ function VimeoPlayer({ video, onComplete, onStart }) {
     const player = playerRef.current
     if (!player) return
     if (state.isPlaying) { await player.pause().catch(() => {}); return }
-    if (onStartRef.current?.() === false) return
+    if (await onStartRef.current?.() === false) return
     await player.play().catch(() => setState(value => ({ ...value, error: 'Não foi possível iniciar este vídeo.' })))
   }
 
@@ -144,20 +144,20 @@ function DirectPlayer({ video, onComplete, onStart }) {
     setError('')
   }
   const handlePause = () => setIsPlaying(false)
-  const handleEnded = () => {
+  const handleEnded = async () => {
     const element = ref.current
     if (element && !completed.current && element.duration > 0 && element.currentTime >= element.duration - 0.25) {
       completed.current = true
       setIsPlaying(false)
       setProgress(100)
-      onComplete?.()
+      await onComplete?.()
     }
   }
   async function togglePlayback() {
     const element = ref.current
     if (!element) return
     if (!element.paused) { element.pause(); return }
-    if (onStart?.() === false) return
+    if (await onStart?.() === false) return
     try { await element.play() } catch { setError('Não foi possível iniciar este vídeo neste navegador.') }
   }
 
@@ -174,7 +174,7 @@ function DirectPlayer({ video, onComplete, onStart }) {
   </div>
 }
 
-export default function RestrictedLessonPlayer({ videoUrl, viewsUsed = 0, onStart = () => true, onComplete = () => {}, className = '' }) {
+export default function RestrictedLessonPlayer({ videoUrl, viewsUsed = 0, onStart = () => true, onComplete = () => {}, className = '', serverEnforced = false }) {
   const video = classifyRestrictedVideo(videoUrl)
   const used = Math.min(2, Math.max(0, Number.isFinite(Number(viewsUsed)) ? Number(viewsUsed) : 0))
   const locked = used >= 2
@@ -193,6 +193,6 @@ export default function RestrictedLessonPlayer({ videoUrl, viewsUsed = 0, onStar
       <p>{!videoUrl ? 'O vídeo desta aula ainda não foi configurado.' : video.provider === 'youtube' ? 'YouTube não permite aplicar esta regra sem alterar a experiência padrão do player.' : video.provider === 'drive' ? 'Google Drive não permite verificar uma conclusão integral com segurança.' : 'Este formato de vídeo não é compatível com a regra de conclusão restrita.'}</p>
       {video.previewUrl && <a href={video.previewUrl} target="_blank" rel="noopener noreferrer">Abrir prévia do vídeo</a>}
     </div>}
-    <small className="rlp-demo-note">Demonstração visual: o limite não é aplicado nem validado no servidor.</small>
+    {!serverEnforced && <small className="rlp-demo-note">Demonstração visual: o limite não é aplicado nem validado no servidor.</small>}
   </section>
 }

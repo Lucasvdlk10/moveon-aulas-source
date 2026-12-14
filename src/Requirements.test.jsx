@@ -56,11 +56,13 @@ describe('MoveOn official frontend requirement slices', () => {
     expect(localStorage.getItem('moveonCourses')).toContain('Curso local de teste')
   })
 
-  it('uses a calendar initialized to November 2026 and opens a create-event dialog', async () => {
+  it('uses a calendar initialized to the current month and opens a create-event dialog', async () => {
+    const today = new Date()
+    const expectedMonth = new Intl.DateTimeFormat('pt-BR', { month: 'long', year: 'numeric' }).format(today).replace(' de ', ' ').replace(/^./, value => value.toUpperCase())
     const user = userEvent.setup()
     await enterAdmin(user)
     await user.click(screen.getByRole('button', { name: 'Agenda' }))
-    expect(screen.getByRole('heading', { name: 'Novembro 2026' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: expectedMonth })).toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: /Novo evento/ }))
     expect(screen.getByRole('dialog', { name: /Novo evento/ })).toBeInTheDocument()
     expect(screen.getByLabelText(/Destinatários/)).toBeInTheDocument()
